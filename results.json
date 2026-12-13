@@ -1,0 +1,47 @@
+{
+  "scenarios": {
+    "clean": {
+      "verdict": "pass",
+      "failed_gates": [],
+      "q30_before": 0.995,
+      "q30_after": 0.9951,
+      "reads_kept_fraction": 1.0,
+      "bases_removed_fraction": 0.002,
+      "accounting_reconciles": true
+    },
+    "adapter-heavy": {
+      "verdict": "fail",
+      "failed_gates": [
+        "adapter"
+      ],
+      "q30_before": 0.9217,
+      "q30_after": 0.9317,
+      "reads_kept_fraction": 1.0,
+      "bases_removed_fraction": 0.0295,
+      "accounting_reconciles": true
+    },
+    "quality-drop": {
+      "verdict": "fail",
+      "failed_gates": [
+        "q30_fraction",
+        "mean_quality"
+      ],
+      "q30_before": 0.1999,
+      "q30_after": 0.4255,
+      "reads_kept_fraction": 0.9593,
+      "bases_removed_fraction": 0.549,
+      "accounting_reconciles": true
+    },
+    "over-amplified": {
+      "verdict": "fail",
+      "failed_gates": [
+        "duplication"
+      ],
+      "q30_before": 0.9215,
+      "q30_after": 0.9224,
+      "reads_kept_fraction": 1.0,
+      "bases_removed_fraction": 0.0026,
+      "accounting_reconciles": true
+    }
+  }
+}
